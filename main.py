@@ -49,7 +49,7 @@ def get_courses():
             },
             {
                 "id": 3,
-                "title": "Backend Development",
+                "title": "Production Backend Engineering",
                 "duration": "8 weeks",
             },
         ],
